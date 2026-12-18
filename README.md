@@ -1,4 +1,4 @@
-# The Enchanted Library — organised Vite project
+# The Enchanted Library 
 
 This project keeps the supplied Three.js + PDF.js library implementation and separates the large vendor libraries, original application logic, styling, and new TypeScript enhancements into files. The original 3D scene and reader scripts are preserved rather than replaced with a static redesign.
 
@@ -12,6 +12,13 @@ This project keeps the supplied Three.js + PDF.js library implementation and sep
 - PWA manifest and service worker shell caching.
 - Optional FastAPI health-check starter in `backend/`.
 - An optional GLSL firefly glow shader for future custom particle work.
+
+<img width="955" height="898" alt="Screenshot 2026-12-18 145346" src="https://github.com/user-attachments/assets/f4e5350c-4728-4b2e-ac63-a9ccff1f20cf" />
+
+<img width="878" height="836" alt="Screenshot 2026-12-18 145409" src="https://github.com/user-attachments/assets/f7105487-2e06-48d8-b9e3-3a8b6ff32a5b" />
+
+<img width="952" height="908" alt="Screenshot 2026-12-18 145605" src="https://github.com/user-attachments/assets/f2745f89-b5cc-4a7e-838e-3f9ed103f3ed" />
+
 
 ## Run on Windows (PowerShell)
 
